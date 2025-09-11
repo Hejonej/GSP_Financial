@@ -51,7 +51,6 @@ from config import (
     EXCLUDED_KEYWORDS_BY_CATEGORY, get_excluded_keywords_for_category, get_main_category_for_company,  # 카테고리별 키워드 필터링
     EXCLUSION_CRITERIA,
     get_exclusion_criteria_for_category,  # 카테고리별 제외 기준
-    ADDITIONAL_EXCLUSION_RULES,  # 추가 제외 규칙
     DUPLICATE_HANDLING,
     SELECTION_CRITERIA, 
     GPT_MODELS,
